@@ -1,0 +1,68 @@
+{
+  "study_id": "deo.math.robustness-lab.aimo-interp",
+  "guide_url": "https://deomath.org/research/scope-trace-v04/robustness-lab.json",
+  "github": {
+    "url": "https://github.com/solucience/deo-robustness-lab",
+    "task": "Read the retrospective and verify the published aggregates.",
+    "evidence_revision": "597d6aac6c0972362d399bbb2a32e23b0ab4fe87",
+    "command": "python research/aimo-interp/postmortem/verify_evidence.py",
+    "expect": "PASS_AGGREGATE_CONSISTENCY",
+    "next": [
+      "huggingface",
+      "kaggle",
+      "deomath"
+    ]
+  },
+  "huggingface": {
+    "url": "https://huggingface.co/datasets/SOLUCIENCE/deo-robustness-lab",
+    "task": "Inspect eight archived validation runs and one separate CPU pilot record. Do not pool rows.",
+    "revision": "51523428636bfcd11c0773527ee262afa024d55f",
+    "files": [
+      {
+        "url": "https://huggingface.co/datasets/SOLUCIENCE/deo-robustness-lab/resolve/51523428636bfcd11c0773527ee262afa024d55f/runs.jsonl",
+        "sha256": "8bea65e15fa67ddc0dabebb8daf8fd576cb1556b6d67ecaffafea7befdf814ae"
+      },
+      {
+        "url": "https://huggingface.co/datasets/SOLUCIENCE/deo-robustness-lab/resolve/51523428636bfcd11c0773527ee262afa024d55f/pilot.jsonl",
+        "sha256": "296bd88419d148bfa6dfe4d2466a38e8e74f6be0a32706b756613169c396ef0c"
+      },
+      {
+        "url": "https://huggingface.co/datasets/SOLUCIENCE/deo-robustness-lab/resolve/51523428636bfcd11c0773527ee262afa024d55f/replay.py",
+        "sha256": "65b316b68280342a13a68d26e6512a505dd6db72ed11709575645266db7ab3da"
+      }
+    ],
+    "command": "python replay.py",
+    "working_directory": "Place the three verified files in the same local directory.",
+    "expect": "PASS_LAB_REPLAY",
+    "next": [
+      "deomath"
+    ]
+  },
+  "kaggle": {
+    "url": "https://www.kaggle.com/code/solucience/deo-robustness-lab-aimo-interp-evidence-replay",
+    "task": "Replay the same comparison in the CPU notebook. Run the cells in order, without network access.",
+    "slug": "solucience/deo-robustness-lab-aimo-interp-evidence-replay",
+    "source_utf8_sha256": "6c32b24aae8a434acd11df7181b005938afac591fa729cee4367d76e77d1bab1",
+    "expect": "PASS_LAB_REPLAY",
+    "next": [
+      "huggingface",
+      "deomath"
+    ]
+  },
+  "deomath": {
+    "url": "https://deomath.org/research/scope-trace-v04#robustness-lab",
+    "task": "Review interpretation and limits. For a separate integer-sum task, read the input guide.",
+    "own_input_guide": "https://deomath.org/research/scope-trace-v04/agent.json",
+    "next": [
+      "github",
+      "huggingface",
+      "kaggle"
+    ]
+  },
+  "policy": {
+    "max_visits_per_channel": 1,
+    "stop_when": "Stop once the task is answered. On a mismatch, record the revision and observed values; do not infer a model result.",
+    "scope": "One source, multiple formats. Not independent replications, model runs or private-label verification.",
+    "automatic_payment": false
+  }
+}

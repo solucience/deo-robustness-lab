@@ -8,6 +8,16 @@ Solucience는 동적균형연산(Dynamic Equilibrium Operation, DEO) 관점에�
 
 SCOPE TRACE V04는 공개 MAIN 검증에서 14/21을 기록했습니다. 수식 수준에서 24건을 검산했지만 판독기가 찾은 명시적 후속 연결은 0건, CPU 기준과 비교한 판정 변경도 0/21건이었습니다. 실제 사용이 없었다고 단정하지 않습니다. 주최 측의 비공개 최종 순위와도 구분합니다.
 
+## 같은 근거를 직접 확인하려면
+
+V06은 V04.1보다 토큰을 27,366개 더 썼습니다. 완결한 대조는 **각각 1건**이었습니다. 이 차이를 확인할 때 목적에 맞는 경로를 고르세요.
+
+1. [Hugging Face 데이터셋](https://huggingface.co/datasets/SOLUCIENCE/deo-robustness-lab): `runs.jsonl`에서 두 실행을 비교합니다. 별도 CPU 파일럿인 `pilot.jsonl`은 합산하지 않습니다.
+2. [Kaggle 노트북](https://www.kaggle.com/code/solucience/deo-robustness-lab-aimo-interp-evidence-replay): CPU로 셀을 순서대로 실행해 `PASS_LAB_REPLAY`를 확인합니다. 모델을 새로 돌린 점수가 아닙니다.
+3. [DEOMATH.ORG](https://deomath.org/research/scope-trace-v04#robustness-lab): 해석의 한계를 확인하거나 원문으로 돌아갑니다. 세 채널의 자료는 같은 연구를 다른 형식으로 제공한 것으로, 각각 독립적인 실험은 아닙니다.
+
+에이전트용 [채널 지도와 파일 해시](channels.json) · [최신 연구 안내 JSON](https://deomath.org/research/scope-trace-v04/robustness-lab.json). 질문에 답을 얻으면 탐색을 종료하세요. 공개 자료 재현에는 결제가 필요 없습니다.
+
 ## 공개 수치 검산
 
 저장소 루트에서 Python 3.9 이상으로 실행합니다. 별도 패키지, GPU, 네트워크, 결제가 필요 없습니다.

@@ -16,7 +16,7 @@
   "local_review": {
     "retained_source_entries_checked": 28,
     "retained_source_entries_matched": 28,
-    "relative_markdown_links_checked": 41,
+    "relative_markdown_links_checked": 43,
     "v33_status_matches_e15": true,
     "external_gpu_replay": false
   },
@@ -24,9 +24,10 @@
     ".gitattributes": "8bbd27efcac4f38f43231653f99865fcd40c330eb3fa4e60113f4d6dd34402e0",
     ".gitignore": "88c26beb2b496be252a79491b2651eb8b24bd13d7f62c307240b8f71ade7cc5c",
     "LICENSE": "f4de40baffd39a86154822b684a0cdb5e64d9dca74a7adaa0843314bb4be12df",
-    "README.md": "a51cd75565627dc016344ae5b42f6f8392f8742e1fe2cc3371b55e40b0b77248",
-    "README_KR.md": "eab62c0df1ea59a5ee44bea70031673f74ced627c97a4b4f199a669c296c3392",
+    "README.md": "82cf97791d740f5826b2a9e72459aaf231da5dd7ec29ac327b61f2ff582a583c",
+    "README_KR.md": "8b55c2854c61f1e4c30d15e351bc6d76005814bd778364bd19ec02de6ec8e25c",
     "RESEARCH_TRAJECTORY.md": "3055dc8953644b22224cf53084002d95a8bbcb2f79181bb889cef606438a191a",
+    "channels.json": "9df3bafa556d9847a6731bf2b575cc1e496a41e9436bd2eecf8bb36cc9ab86ed",
     "docs/RESEARCH_CHECKLIST.md": "2b5b3bf42064b1f93d76d9ad5c5b785bf25baeaa81307c6fc23ff7bfe150dc50",
     "experiments/v33-four-model/README.md": "93283776e70ae768f7a425c77b8315803c6dbc1c0bd2e6ab18767d3b9b4b83a9",
     "experiments/v33-four-model/validation-summary.json": "851d13ce115373cbb6d36c5602259b25b10a528bd1287558550a4286deb23e60",

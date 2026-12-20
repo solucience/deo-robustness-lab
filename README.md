@@ -14,6 +14,16 @@ Our first case is SCOPE TRACE V04. It verified 24 local claims, recognized no ex
 | Did changing more decisions help? | One CPU variant corrected two and damaged five, conditional on aligned labels. | [Research trajectory](RESEARCH_TRAJECTORY.md) |
 | Have four models been compared on GPU? | No results yet. CPU protocol tests and mock GPU checks only for this pilot. | [V33 status](experiments/v33-four-model/README.md) |
 
+## Reproduce one comparison
+
+Did 27,366 more tokens yield a second completed contrast? Both runs finished **one**. Check the same evidence in the format you need:
+
+1. [Hugging Face dataset](https://huggingface.co/datasets/SOLUCIENCE/deo-robustness-lab): compare V04.1 and V06 in `runs.jsonl`. Keep the CPU pilot in `pilot.jsonl` separate.
+2. [Kaggle notebook](https://www.kaggle.com/code/solucience/deo-robustness-lab-aimo-interp-evidence-replay): run the cells in order on CPU. Expect `PASS_LAB_REPLAY`, not a new model score.
+3. [DEOMATH.ORG](https://deomath.org/research/scope-trace-v04#robustness-lab): review the limits or return to the source. These are different views of one study, not independent replications.
+
+Agents: [channel map and file hashes](channels.json) · [live research guide](https://deomath.org/research/scope-trace-v04/robustness-lab.json). Choose one route and stop when the question is answered. No payment is needed for replay.
+
 ## Replay the published arithmetic
 
 From the repository root, with Python 3.9+ and only the standard library:
