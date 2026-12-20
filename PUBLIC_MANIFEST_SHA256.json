@@ -1,0 +1,39 @@
+{
+  "edition": "2026-12-20",
+  "algorithm": "SHA-256",
+  "scope": "Published files except this manifest; paths relative to repository root. The evidence ledger and checker retain their original handoff bytes.",
+  "prior_release": "3cb07708ab31bfcd0d59f2b05b01b27969d190fe",
+  "public_replay": {
+    "status": "PASS_AGGREGATE_CONSISTENCY",
+    "source_groups": 17,
+    "catalogued_source_files": 28,
+    "verified_retained_source_hashes": 0,
+    "gpu_token_delta": 27366,
+    "gpu_elapsed_delta_seconds": 436.6,
+    "historical_gpu_reproduction": "NOT_RUN",
+    "independent_hidden_score": "UNMEASURED"
+  },
+  "local_review": {
+    "retained_source_entries_checked": 28,
+    "retained_source_entries_matched": 28,
+    "relative_markdown_links_checked": 41,
+    "v33_status_matches_e15": true,
+    "external_gpu_replay": false
+  },
+  "files": {
+    ".gitattributes": "8bbd27efcac4f38f43231653f99865fcd40c330eb3fa4e60113f4d6dd34402e0",
+    ".gitignore": "88c26beb2b496be252a79491b2651eb8b24bd13d7f62c307240b8f71ade7cc5c",
+    "LICENSE": "f4de40baffd39a86154822b684a0cdb5e64d9dca74a7adaa0843314bb4be12df",
+    "README.md": "a51cd75565627dc016344ae5b42f6f8392f8742e1fe2cc3371b55e40b0b77248",
+    "README_KR.md": "eab62c0df1ea59a5ee44bea70031673f74ced627c97a4b4f199a669c296c3392",
+    "RESEARCH_TRAJECTORY.md": "3055dc8953644b22224cf53084002d95a8bbcb2f79181bb889cef606438a191a",
+    "docs/RESEARCH_CHECKLIST.md": "2b5b3bf42064b1f93d76d9ad5c5b785bf25baeaa81307c6fc23ff7bfe150dc50",
+    "experiments/v33-four-model/README.md": "93283776e70ae768f7a425c77b8315803c6dbc1c0bd2e6ab18767d3b9b4b83a9",
+    "experiments/v33-four-model/validation-summary.json": "851d13ce115373cbb6d36c5602259b25b10a528bd1287558550a4286deb23e60",
+    "research/aimo-interp/RESEARCH_CONTEXT_ADDENDUM.md": "ab3df43d4730e65588006ed40d049300f65a9c478de1737ed99a3f425c51b203",
+    "research/aimo-interp/postmortem/README.md": "a95c17997d9ea5a4fca02705ff3f587467e41acb49e58757e6694251267cbb0d",
+    "research/aimo-interp/postmortem/README_KR.md": "59a0eeebc2f38c6c3235cb2c4e1ba95ed799ff2b08eb1d1f3740b705b6a3af76",
+    "research/aimo-interp/postmortem/evidence.json": "7d0770f3dc53a99c76fa9a7e8bfe901d5627eef69903d3cefee31740ba41a64b",
+    "research/aimo-interp/postmortem/verify_evidence.py": "70b59a6c092e26bf7a25b9bacb06ee92b2b5f51a8cff438993e9eb74a0c6f14c"
+  }
+}

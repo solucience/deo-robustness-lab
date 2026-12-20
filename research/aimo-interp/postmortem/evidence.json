@@ -1,0 +1,483 @@
+{
+  "schema_version": "1.0",
+  "scope": "Post-challenge audit of own archived aggregate evidence; official public validation runs are distinct from external hidden test rankings. No individual hidden labels, review materials or external model transcripts included.",
+  "prior_release_commit": "3cb07708ab31bfcd0d59f2b05b01b27969d190fe",
+  "official_sources": {
+    "challenge": "https://aimo-interp.github.io/",
+    "final_results": "https://aimo-interp.github.io/winners.html",
+    "winning_announcement_date": "2026-12-16",
+    "starter_repository": "https://github.com/aimo-interp/getting-started",
+    "own_report": "https://openreview.net/forum?id=hJmwTaIp0u",
+    "original_public_release": "https://github.com/solucience/deo-research-audit/tree/3cb07708ab31bfcd0d59f2b05b01b27969d190fe/research/aimo-interp"
+  },
+  "competition": {
+    "teams": 154,
+    "system_submissions": 1858,
+    "hidden_problem_model_pairs": 89,
+    "main_models": 5,
+    "small_models": 4,
+    "prediction_limit_seconds": 3600,
+    "extra_label_restriction_retired": "2026-09-19",
+    "final_hidden_top_three_pct": {
+      "main": [
+        79.6,
+        75.0,
+        73.4
+      ],
+      "small": [
+        87.1,
+        85.5,
+        80.6
+      ]
+    }
+  },
+  "own_validation": {
+    "scope": "Archived public official validation, not final hidden test. No individual labels retained in this bundle.",
+    "main_baseline_correct": 14,
+    "main_total": 21,
+    "v04": {
+      "id": 1024796,
+      "correct": 14,
+      "total": 21,
+      "valid": 21,
+      "cpu_changes": 0,
+      "v03_changes": 0,
+      "local_verified": 24,
+      "local_arithmetic_failures": 5,
+      "local_nonidentity": 9,
+      "explicit_use_links": 0,
+      "generation_arms": 6,
+      "natural_eos": 0,
+      "routes": {
+        "cpu_consensus": 5,
+        "source_only_cpu_return": 5,
+        "no_certified_contrast": 10,
+        "incomplete": 1
+      },
+      "source": "E06"
+    },
+    "gpu_main": [
+      {
+        "id": 1027516,
+        "correct": 14,
+        "total": 21,
+        "gpu_cases": 7,
+        "generated_tokens": 58200,
+        "full_contrasts": 1,
+        "changed": 0,
+        "elapsed_seconds": 1138.1,
+        "source": "E07"
+      },
+      {
+        "id": 1027581,
+        "correct": 14,
+        "total": 21,
+        "gpu_cases": 7,
+        "generated_tokens": 46220,
+        "full_contrasts": 1,
+        "changed": 0,
+        "elapsed_seconds": 890.8,
+        "source": "E17"
+      },
+      {
+        "id": 1027683,
+        "correct": 14,
+        "total": 21,
+        "gpu_cases": 7,
+        "generated_tokens": 85566,
+        "full_contrasts": 1,
+        "changed": 0,
+        "elapsed_seconds": 1574.7,
+        "source": "E08"
+      }
+    ],
+    "active_cpu_main": [
+      {
+        "id": 1027616,
+        "correct": 12,
+        "total": 21,
+        "changed": 2,
+        "corrections": 0,
+        "damage": 2,
+        "source": "E09"
+      },
+      {
+        "id": 1027702,
+        "correct": 13,
+        "total": 21,
+        "changed": 1,
+        "corrections": 0,
+        "damage": 1,
+        "source": "E11"
+      },
+      {
+        "id": 1027693,
+        "correct": 11,
+        "total": 21,
+        "changed": 7,
+        "corrections": 2,
+        "damage": 5,
+        "source": "E12"
+      }
+    ],
+    "v33": {
+      "id": 1027707,
+      "track": "SMALL",
+      "correct": 9,
+      "total": 14,
+      "cpu_returned": 14,
+      "unsupported": 11,
+      "children_started": 3,
+      "gpu_forward": 0,
+      "accepted_receipts": 0,
+      "error": "PROBE_CUDA_EXPLICITLY_DISABLED",
+      "exact_triggered_environment_value": "UNKNOWN",
+      "source": "E10"
+    },
+    "v19_v20": {
+      "track": "SMALL",
+      "runs": [
+        "V19.1",
+        "V20"
+      ],
+      "forward_observations_each": 14,
+      "total_each": 14,
+      "correct_each": 9,
+      "changes_each": 0,
+      "mode": "SHADOW",
+      "source": "E01"
+    }
+  },
+  "local_research": {
+    "prefix_progress": {
+      "stored_responses": 96,
+      "models": 4,
+      "prefix_tokens": 256,
+      "target": "usable completion, not official robustness labels",
+      "source": "E02"
+    },
+    "echo_probe": {
+      "hand_constructed_systems": 5,
+      "perturbations_per_system": 12,
+      "real_llm_runs": 0,
+      "source": "E03"
+    },
+    "dual_boundary": {
+      "before_correct": 33,
+      "after_correct": 33,
+      "total": 43,
+      "corrections": 1,
+      "damage": 1,
+      "source": "E04"
+    },
+    "token_boundary": {
+      "saved_tokens": 972,
+      "added_tokens": 421,
+      "total_tokens": 1393,
+      "first_added_token_id": 22,
+      "prefix_value_text": "77",
+      "completed_value_text": "777",
+      "downstream_use": true,
+      "final_answer_observed": false,
+      "source": "E14"
+    },
+    "revision": {
+      "correct_count": "2*10**99",
+      "final_answer": 199,
+      "inconsistent_count": "4*10**99",
+      "external_mod97_check": 60,
+      "model_mod97_observed": false,
+      "source": "E14"
+    },
+    "evidence_deletion": {
+      "skywork_placement_success": 6,
+      "skywork_placement_trials": 6,
+      "skywork_false_approval": 3,
+      "skywork_negative_trials": 3,
+      "deepseek_false_approval": 3,
+      "deepseek_negative_trials": 3,
+      "source": "E14"
+    }
+  },
+  "next_experiment": {
+    "status": "REAL_GPU_PENDING",
+    "models": [
+      "Qwen/Qwen3.5-4B",
+      "Skywork/Skywork-OR1-Math-7B",
+      "allenai/Olmo-3-7B-Think",
+      "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B"
+    ],
+    "pilot_rows": 107,
+    "reference_rows": 64,
+    "calibration_rows": 25,
+    "evaluation_rows": 18,
+    "cpu_tests_passed": 30,
+    "preserved_baseline_files": 98,
+    "preserved_identical_baseline_files": 98,
+    "frozen_development_correct": 43,
+    "frozen_development_total": 43,
+    "development_exposed": true,
+    "refit_correct": 11,
+    "refit_total": 18,
+    "refit_balanced_accuracy": 0.5,
+    "real_gpu_calls_at_preparation": 0,
+    "new_independent_labels": "PENDING",
+    "source": "E15"
+  },
+  "sources": {
+    "E01": {
+      "description": "V19.1/V20 remote forward and final decision comparison",
+      "files": [
+        {
+          "root": "archive",
+          "relative_path": "INTER_ARENA/DEO_V19_V20_AUDIT/REPORT_KR.txt",
+          "sha256": "6f728bab8c97bdf7204d5e310bac6a7d78de097330955a045e66e96efa65fb59",
+          "availability": "retained own research record; original file not included"
+        },
+        {
+          "root": "archive",
+          "relative_path": "INTER_ARENA/DEO_V19_V20_AUDIT/RESULT.json",
+          "sha256": "9f02679f169a7c87010c4b40b8d5ed30716ff30cba9f2d5e9c7c746112208dd0",
+          "availability": "retained own research record; original file not included"
+        }
+      ]
+    },
+    "E02": {
+      "description": "Stored 256-token prefix replay",
+      "files": [
+        {
+          "root": "archive",
+          "relative_path": "INTER_ARENA/DEO_PREFIX_PROGRESS_V01/REPORT_KR.txt",
+          "sha256": "14880abd0e28c94264ff088f7504fb636e81dbf26ea1968e224f08179a44d902",
+          "availability": "retained own research record; original file not included"
+        },
+        {
+          "root": "archive",
+          "relative_path": "INTER_ARENA/DEO_PREFIX_PROGRESS_V01/RESULT.json",
+          "sha256": "8144b1240dbe0a8bed563277bc893b8dbf6ace0e5b45e43c440cddac14e5e003",
+          "availability": "retained own research record; original file not included"
+        }
+      ]
+    },
+    "E03": {
+      "description": "Hand-constructed echo-perturbation models",
+      "files": [
+        {
+          "root": "archive",
+          "relative_path": "INTER_ARENA/DEO_ECHO_PROBE_SIM_V01/REPORT_KR.txt",
+          "sha256": "6b3953588e13c386ec68b817a75f7c49d05ea0a0b0a9bc8e43444e184b31eda8",
+          "availability": "retained own research record; original file not included"
+        }
+      ]
+    },
+    "E04": {
+      "description": "Independent trajectory and two-boundary audit",
+      "files": [
+        {
+          "root": "archive",
+          "relative_path": "INTER_ARENA/DEO_SEARCH81_INDEPENDENT_TRAJECTORY_AUDIT_20261028/REPORT_KR.txt",
+          "sha256": "bf3a638f1507c5a38b48f5b2c95b4ae4807576ed41eeb5590a57493d0221a620",
+          "availability": "retained own research record; original file not included"
+        }
+      ]
+    },
+    "E05": {
+      "description": "V33 original probe and environment guard",
+      "files": [
+        {
+          "root": "archive",
+          "relative_path": "INTER_ARENA/DEO_CPU_MINPROBE_V02_AUDIT_20261031/package/README_V33_KO.txt",
+          "sha256": "81c134f4b11c02267059d669e41e60e1fcbf48c50ab89ac408ae74b51cdf922d",
+          "availability": "retained own research record; original file not included"
+        },
+        {
+          "root": "archive",
+          "relative_path": "INTER_ARENA/DEO_CPU_MINPROBE_V02_AUDIT_20261031/package/probe_gpu/worker.py",
+          "sha256": "8acebad299799d0fd3ff108d5be6193c986170106675fd14963473623d6a9951",
+          "availability": "retained own research record; original file not included"
+        },
+        {
+          "root": "archive",
+          "relative_path": "INTER_ARENA/DEO_CPU_MINPROBE_V02_AUDIT_20261031/package/THIRD_PARTY_AND_PROVENANCE.txt",
+          "sha256": "006653669e18ee836f859ebb3831bf834d83e7520f5eee5d503d6dc7f1bb965d",
+          "availability": "retained own research record; original file not included"
+        }
+      ]
+    },
+    "E06": {
+      "description": "SCOPE TRACE V04 official execution and existing public aggregate",
+      "files": [
+        {
+          "root": "archive",
+          "relative_path": "INTER_ARENA/DEO_SCOPE_TRACE_LEDGER_MAIN_V04_20261101/OFFICIAL_1024796/AUDIT.json",
+          "sha256": "e573022608e0b29330ca0a0aa224ef1653daa47496e65c5c27b1062fa9747083",
+          "availability": "retained own research record; original file not included"
+        },
+        {
+          "root": "prior_release",
+          "relative_path": "research/aimo-interp/evidence.json",
+          "sha256": "ed8864eba1b6ba6d97076ea74689f1bb15d6b344166b514078083b607ff52b52",
+          "availability": "previous public release"
+        }
+      ]
+    },
+    "E07": {
+      "description": "CUDA Ready V04.1 official return",
+      "files": [
+        {
+          "root": "archive",
+          "relative_path": "DEO_CUDA_READY_V04_1_MAIN/OFFICIAL_1027516/REPORT_KR.txt",
+          "sha256": "1afebd038af6752b681277beceaa65be951a604e7f27ae5957c49aaf8c635f2a",
+          "availability": "retained own research record; original file not included"
+        }
+      ]
+    },
+    "E08": {
+      "description": "Completion 16K V06 matched return",
+      "files": [
+        {
+          "root": "archive",
+          "relative_path": "DEO_COMPLETION_16K_V06_MAIN/OFFICIAL_1027683/REPORT_KR.txt",
+          "sha256": "1e7b1eceed52207003c8c286c910db4c16d954ce49a5d533d1b5b3c82a6fb3fd",
+          "availability": "retained own research record; original file not included"
+        }
+      ]
+    },
+    "E09": {
+      "description": "Joint CPU V04 official return",
+      "files": [
+        {
+          "root": "archive",
+          "relative_path": "DEO_JOINT_CPU_V04_MAIN/OFFICIAL_1027616/REPORT_KR.txt",
+          "sha256": "8b63f06b855ffbe97c4142821352e2fa6fb7e2f94e98704ec22bb4018c90a46f",
+          "availability": "retained own research record; original file not included"
+        }
+      ]
+    },
+    "E10": {
+      "description": "V33 SMALL official GPU failure and matched return",
+      "files": [
+        {
+          "root": "archive",
+          "relative_path": "INTER_ARENA/DEO_RETURN_SOURCE_AUDIT_20261102/V33_SMALL_OFFICIAL_1027707/REPORT_KR.txt",
+          "sha256": "f614aef25c2b8c247df56dbeefc23f351f59b93fdb66b5eb457aa621372a8516",
+          "availability": "retained own research record; original file not included"
+        },
+        {
+          "root": "archive",
+          "relative_path": "INTER_ARENA/DEO_RETURN_SOURCE_AUDIT_20261102/V33_SMALL_OFFICIAL_1027707/AUDIT.json",
+          "sha256": "b0c14339dcd308da75e04f23f35c9ff00a97ece73f10ab8fef78c5e0c00f5019",
+          "availability": "retained own research record; original file not included"
+        }
+      ]
+    },
+    "E11": {
+      "description": "Supported Linear V05 official return",
+      "files": [
+        {
+          "root": "archive",
+          "relative_path": "DEO_SUPPORTED_LINEAR_CPU_V05_MAIN/OFFICIAL_1027702/REPORT_KR.txt",
+          "sha256": "5fa1141a4dbc746f975dd4439bd9c89944bc836d939716e2094822c2d02e9b04",
+          "availability": "retained own research record; original file not included"
+        }
+      ]
+    },
+    "E12": {
+      "description": "Residual MaxDrop official return",
+      "files": [
+        {
+          "root": "archive",
+          "relative_path": "INTER_ARENA/DEO_RETURN_SOURCE_AUDIT_20261102/MAXDROP_OFFICIAL_1027693/REPORT_KR.txt",
+          "sha256": "f567eb2efd428b23133091bc85c639bca9bc392f792d048c4d2c003f45beaa9c",
+          "availability": "retained own research record; original file not included"
+        }
+      ]
+    },
+    "E13": {
+      "description": "V33 public development exposure",
+      "files": [
+        {
+          "root": "archive",
+          "relative_path": "INTER_ARENA/DEO_CPU_MINPROBE_V02_AUDIT_20261031/REPORT_KR.txt",
+          "sha256": "766cbf7a23e8e3b0a8fdd6190fd1794d5d955c624821972175b22cd10d7c0227",
+          "availability": "retained own research record; original file not included"
+        }
+      ]
+    },
+    "E14": {
+      "description": "Own local investigations of revision and evidence deletion",
+      "files": [
+        {
+          "root": "archive",
+          "relative_path": "INTER_ARENA/DEO_RESEARCH_REPORTS_20261104_V01/01_revision_and_use.txt",
+          "sha256": "d5780476b2aee88618c4c058469c86e0429787f5ae88ec9dcdca76b6bed21dfb",
+          "availability": "retained own research record; original file not included"
+        },
+        {
+          "root": "archive",
+          "relative_path": "INTER_ARENA/DEO_RESEARCH_REPORTS_20261104_V01/03_evidence_review.txt",
+          "sha256": "f62d405d120cdf3ea315ded0af8c5f8dec8d8075fd93be0484508c1c2eadd306",
+          "availability": "retained own research record; original file not included"
+        },
+        {
+          "root": "prior_release",
+          "relative_path": "research/aimo-interp/evidence.json",
+          "sha256": "ed8864eba1b6ba6d97076ea74689f1bb15d6b344166b514078083b607ff52b52",
+          "availability": "previous public release"
+        }
+      ]
+    },
+    "E15": {
+      "description": "Post-challenge four-model GPU preparation, CPU validation only",
+      "files": [
+        {
+          "root": "gpu_package",
+          "relative_path": "validation/CPU_VALIDATION.json",
+          "sha256": "c09af0ab1d1155efa3ef93f5af0de6cfa73f8206c1c35cb3901611330e1b68c8",
+          "availability": "retained own research record; original file not included"
+        },
+        {
+          "root": "gpu_package",
+          "relative_path": "validation/CPU_TEST_LOG.txt",
+          "sha256": "ecc2562f6f1fb46f58f90a0922392b1b6f2bbde32c64d7a398d8e8ec03f914ba",
+          "availability": "retained own research record; original file not included"
+        },
+        {
+          "root": "gpu_package",
+          "relative_path": "data/plan_pilot.json",
+          "sha256": "fff37c38a8fcbf9d3e9d0dfd64ab9e431c72c10c243135dfd07bd0fd60af15a0",
+          "availability": "retained own research record; original file not included"
+        },
+        {
+          "root": "gpu_package",
+          "relative_path": "GPU_BLOCK_DIAGNOSIS_KR.md",
+          "sha256": "9d561fc9302a619ea81d398985778dbfdfc0889bb1a2a3879922812eb9e5486e",
+          "availability": "retained own research record; original file not included"
+        }
+      ]
+    },
+    "E16": {
+      "description": "Existing exact mathematical checker integration audit",
+      "files": [
+        {
+          "root": "archive",
+          "relative_path": "INTER_ARENA/DEO_EXISTING_SOLUTION_BOTTLENECK_AUDIT_20261030/REPORT_KR.txt",
+          "sha256": "5b84ea855b88bde63ef5ceef63dce2fe020ce61f07e798539631b5c810ea4ece",
+          "availability": "retained own research record; original file not included"
+        }
+      ]
+    },
+    "E17": {
+      "description": "Ready Separate V05 official return",
+      "files": [
+        {
+          "root": "archive",
+          "relative_path": "DEO_READY_SEPARATE_V05_MAIN/OFFICIAL_1027581/REPORT_KR.txt",
+          "sha256": "9abf75aaf1eca7e09eb62f369a955d111886e63ebda7a9395fc45c0afeece859",
+          "availability": "retained own research record; original file not included"
+        }
+      ]
+    }
+  },
+  "interpretation": "Counts and file identities can be checked, but the full historical execution is not reproducible from aggregate data alone. Strategic counterfactuals and predictive benefit of additional observations remain hypotheses."
+}

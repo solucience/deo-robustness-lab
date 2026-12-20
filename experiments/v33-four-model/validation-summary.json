@@ -1,0 +1,25 @@
+{
+  "status": "REAL_GPU_PENDING",
+  "models": [
+    "Qwen/Qwen3.5-4B",
+    "Skywork/Skywork-OR1-Math-7B",
+    "allenai/Olmo-3-7B-Think",
+    "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B"
+  ],
+  "pilot_rows": 107,
+  "reference_rows": 64,
+  "calibration_rows": 25,
+  "evaluation_rows": 18,
+  "cpu_tests_passed": 30,
+  "preserved_baseline_files": 98,
+  "preserved_identical_baseline_files": 98,
+  "frozen_development_correct": 43,
+  "frozen_development_total": 43,
+  "development_exposed": true,
+  "refit_correct": 11,
+  "refit_total": 18,
+  "refit_balanced_accuracy": 0.5,
+  "real_gpu_calls_at_preparation": 0,
+  "new_independent_labels": "PENDING",
+  "source": "E15"
+}
