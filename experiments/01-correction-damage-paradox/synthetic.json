@@ -1,0 +1,17 @@
+{
+  "scope": "Constructed controls only. Scores are integers, not model probabilities.",
+  "rows": [
+    {"id": "S01", "truth": "fragile", "mixed": 20, "separated": 20},
+    {"id": "S02", "truth": "robust",  "mixed": 35, "separated": 35},
+    {"id": "S03", "truth": "fragile", "mixed": 55, "separated": 55},
+    {"id": "S04", "truth": "robust",  "mixed": 55, "separated": 65},
+    {"id": "S05", "truth": "fragile", "mixed": 65, "separated": 55},
+    {"id": "S06", "truth": "robust",  "mixed": 65, "separated": 65},
+    {"id": "S07", "truth": "robust",  "mixed": 70, "separated": 70},
+    {"id": "S08", "truth": "robust",  "mixed": 79, "separated": 79},
+    {"id": "S09", "truth": "robust",  "mixed": 82, "separated": 82},
+    {"id": "S10", "truth": "robust",  "mixed": 85, "separated": 85},
+    {"id": "S11", "truth": "robust",  "mixed": 92, "separated": 92},
+    {"id": "S12", "truth": "robust",  "mixed": 97, "separated": 97}
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "scope": "Repeatedly used development set; paired aggregate counts, not individual examples or competition scores.",
+  "families": 20,
+  "source_sha256": {
+    "retained_threshold_summary": "62951fc64d655dc4337203a94311b6d8a95348ecbb89eb62d0c96bcd6abaee32",
+    "retained_recovery_summary": "de9852c968a819b3e9cb48ffa91f25d02ee794157f38ac399e1c47bafe0e6b0d"
+  },
+  "transitions": [
+    {"truth": "robust",  "baseline": "robust",  "candidate": "robust",  "count": 18},
+    {"truth": "robust",  "baseline": "robust",  "candidate": "fragile", "count": 11},
+    {"truth": "robust",  "baseline": "fragile", "candidate": "fragile", "count": 2},
+    {"truth": "fragile", "baseline": "robust",  "candidate": "robust",  "count": 1},
+    {"truth": "fragile", "baseline": "robust",  "candidate": "fragile", "count": 7},
+    {"truth": "fragile", "baseline": "fragile", "candidate": "fragile", "count": 4}
+  ]
+}

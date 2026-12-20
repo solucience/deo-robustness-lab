@@ -8,6 +8,16 @@ Solucience는 동적균형연산(Dynamic Equilibrium Operation, DEO) 관점에�
 
 SCOPE TRACE V04는 공개 MAIN 검증에서 14/21을 기록했습니다. 수식 수준에서 24건을 검산했지만 판독기가 찾은 명시적 후속 연결은 0건, CPU 기준과 비교한 판정 변경도 0/21건이었습니다. 실제 사용이 없었다고 단정하지 않습니다. 주최 측의 비공개 최종 순위와도 구분합니다.
 
+## 01 | [교정과 손상의 역설](experiments/01-correction-damage-paradox/README_KR.md)
+
+개발 자료에서 비강건 사례를 7건 더 발견했지만 기존 정답 11건을 잃었습니다. 손상 없이 교정만 남길 수 있을까요? 변경 전후 판정이 같은 두 합성 사례에서 답이 달라집니다. Python 3.9 이상으로 오프라인에서 확인할 수 있습니다.
+
+```sh
+python experiments/01-correction-damage-paradox/replay.py
+```
+
+기대 결과는 `PASS_CORRECTION_DAMAGE`입니다. 과거 집계 수치와 합성 사례를 검산하며 모델을 다시 실행하지 않습니다.
+
 ## 같은 근거를 직접 확인하려면
 
 V06은 V04.1보다 토큰을 27,366개 더 썼습니다. 완결한 대조는 **각각 1건**이었습니다. 이 차이를 확인할 때 목적에 맞는 경로를 고르세요.

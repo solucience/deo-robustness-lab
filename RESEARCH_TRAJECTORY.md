@@ -19,6 +19,8 @@ The stored prefix ended with `77`. One more token completed `777`, which appeare
 
 Compare the same classifier with and without evidence features on paired, held-out problem families. Count corrections and damage separately, including fallback cases. If the paired net gain is nonpositive, do not claim better classification on that set. If fewer cases receive decisions, report the coverage change rather than treating abstentions as successes. See the [experiment checklist](docs/RESEARCH_CHECKLIST.md).
 
+[Follow-up 01: the correction-damage paradox](experiments/01-correction-damage-paradox/README.md) asks a narrower question first: can one threshold separate corrections from damage? The paired development counts and synthetic controls are not the held-out study proposed above.
+
 ## 연구 질문이 바뀐 과정
 
 처음에는 모델 내부를 더 많이 관측하면 판단이 나아지는지 물었습니다. 그러나 관측만 기록하는 정책에서는 결과가 달라질 수 없었습니다. 개발 자료에서 33/43이 유지된 경우에도 정답 하나를 되찾고 다른 하나를 잃었습니다. 같은 점수가 같은 경로를 뜻하지 않았습니다.
@@ -26,3 +28,5 @@ Compare the same classifier with and without evidence features on paired, held-o
 V33의 특정 실행은 신호를 얻지 못했고, V04는 국소 검산에 성공했지만 후속 사용을 확인하지 못했습니다. 다른 실행에서는 실제 GPU 관측을 해도 완결된 비교가 한 건에 그쳤습니다. 관측 실패, 연결 미검출, 판정 유지의 원인을 하나로 묶지 않기로 했습니다.
 
 저장된 응답의 마지막 숫자 `77`은 다음 토큰에서 `777`로 완성되어 뒤 계산에 사용됐습니다. 관측이 끊긴 위치에서는 오답 확정을 보류해야 하지만, 이어진 식을 확인했다고 전체 정답까지 확정할 수도 없습니다. 다음 실험은 같은 입력과 예산에서 근거를 추가했을 때 교정이 손상을 넘어서는지, 그 과정에서 판단을 내린 비율은 유지되는지 비교합니다. 아직 실측 결과는 없습니다.
+
+[후속 연구 01: 교정과 손상의 역설](experiments/01-correction-damage-paradox/README_KR.md)에서는 먼저 단일 문턱으로 교정과 손상을 구별할 수 있는지 물었습니다. 기존 개발 자료의 집계와 합성 대조이며 위에서 제안한 독립 검증 실험과 구분합니다.

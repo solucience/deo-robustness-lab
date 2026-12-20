@@ -1,0 +1,25 @@
+{
+  "historical_aggregate": {
+    "baseline":  {"correct": 33, "total": 43, "robust_hits": 29, "fragile_hits": 4,  "balanced_accuracy": 0.634409},
+    "candidate": {"correct": 29, "total": 43, "robust_hits": 18, "fragile_hits": 11, "balanced_accuracy": 0.748656},
+    "changes": {"corrections": 7, "damage": 11},
+    "full_rollback": {"correct": 33, "recovered_damage": 11, "lost_corrections": 7}
+  },
+  "synthetic": {
+    "baseline_50":  {"correct": 9, "total": 12, "robust_hits": 8, "fragile_hits": 1, "balanced_accuracy": 0.611111},
+    "candidate_75": {"correct": 8, "total": 12, "robust_hits": 5, "fragile_hits": 3, "balanced_accuracy": 0.777778},
+    "changes": {"corrections": 2, "damage": 3},
+    "mixed": {
+      "at_60": {"correct": 9, "total": 12, "robust_hits": 7, "fragile_hits": 2, "balanced_accuracy": 0.722222},
+      "kept": {"corrections": 1, "damage": 1},
+      "recovered_damage": 2, "lost_corrections": 1,
+      "max_corrections_without_damage": 0
+    },
+    "separated": {
+      "at_60": {"correct": 11, "total": 12, "robust_hits": 8, "fragile_hits": 3, "balanced_accuracy": 0.944444},
+      "kept": {"corrections": 2, "damage": 0},
+      "recovered_damage": 3, "lost_corrections": 0,
+      "max_corrections_without_damage": 2
+    }
+  }
+}

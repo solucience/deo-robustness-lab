@@ -7,6 +7,18 @@
 Solucience studies AI reasoning robustness using Dynamic Equilibrium Operation (DEO).
 Our first case is SCOPE TRACE V04. It verified 24 local claims, recognized no explicit downstream uses and changed **0 of 21** baseline predictions. Those are different units. No detected link does not mean the model ignored the evidence.
 
+## 01 | [Can better detection make robustness decisions worse?](experiments/01-correction-damage-paradox/README.md)
+
+A development study caught 7 more fragile cases but damaged 11 correct decisions. Can you keep the fixes without the damage? Two synthetic controls give different answers despite identical before-and-after predictions. Replay the counts and controls offline with Python 3.9+:
+
+```sh
+python experiments/01-correction-damage-paradox/replay.py
+```
+
+Expect `PASS_CORRECTION_DAMAGE`. This checks aggregate arithmetic and constructed examples, not a model rerun.
+
+## AIMO INTERP evidence
+
 | Question | Observation | Inspect |
 | --- | --- | --- |
 | Did we predict robustness? | MAIN public validation: 14/21. Not a hidden leaderboard score. | [Bilingual retrospective](research/aimo-interp/postmortem/README.md) |
