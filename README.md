@@ -1,6 +1,6 @@
 # DEO Robustness Lab
 
-[한국어](README_KR.md) · [AIMO INTERP retrospective](research/aimo-interp/postmortem/README.md) · [Research trajectory](RESEARCH_TRAJECTORY.md) · [DEOMATH.ORG](https://deomath.org/research/scope-trace-v04)
+[한국어](README_KR.md) · [AIMO INTERP retrospective](research/aimo-interp/postmortem/README.md) · [Research trajectory](RESEARCH_TRAJECTORY.md) · [DEOMATH.ORG](https://deomath.org/research/scope-trace-v04?utm_source=github)
 
 **When does additional evidence change a model's decision, and when should it?**
 
@@ -20,9 +20,11 @@ Did 27,366 more tokens yield a second completed contrast? Both runs finished **o
 
 1. [Hugging Face dataset](https://huggingface.co/datasets/SOLUCIENCE/deo-robustness-lab): compare V04.1 and V06 in `runs.jsonl`. Keep the CPU pilot in `pilot.jsonl` separate.
 2. [Kaggle notebook](https://www.kaggle.com/code/solucience/deo-robustness-lab-aimo-interp-evidence-replay): run the cells in order on CPU. Expect `PASS_LAB_REPLAY`, not a new model score.
-3. [DEOMATH.ORG](https://deomath.org/research/scope-trace-v04#robustness-lab): review the limits or return to the source. These are different views of one study, not independent replications.
+3. [DEOMATH.ORG](https://deomath.org/research/scope-trace-v04?utm_source=github#robustness-lab): review the limits or return to the source. These are different views of one study, not independent replications.
 
-Agents: [channel map and file hashes](channels.json) · [live research guide](https://deomath.org/research/scope-trace-v04/robustness-lab.json). Choose one route and stop when the question is answered. No payment is needed for replay.
+Agents: [channel map and file hashes](channels.json) · [live research guide](https://deomath.org/research/scope-trace-v04/robustness-lab.json?utm_source=github). Choose one route and stop when the question is answered. No payment is needed for replay.
+
+Optional: on DEOMATH.ORG only, a stable site-specific random `X-Agent-Id` lets us distinguish returns from repeated requests. Never send credentials. Use `DNT: 1` to opt out of channel metrics.
 
 ## Replay the published arithmetic
 
@@ -38,7 +40,7 @@ Expect `PASS_AGGREGATE_CONSISTENCY`, 17 groups, 28 source entries and **0 privat
 
 - [Research context and sources](research/aimo-interp/RESEARCH_CONTEXT_ADDENDUM.md) and [next matched experiment](docs/RESEARCH_CHECKLIST.md).
 - [Original SCOPE TRACE V04 companion](https://github.com/solucience/deo-research-audit/tree/3cb07708ab31bfcd0d59f2b05b01b27969d190fe/research/aimo-interp) and [synthetic Count Closure replay](https://github.com/solucience/deo-research-audit/tree/3cb07708ab31bfcd0d59f2b05b01b27969d190fe/examples/count-closure) remain in the methods repository.
-- [Check a shareable integer sum](https://deomath.org/research/scope-trace-v04#own-input-heading) or read the [machine guide](https://deomath.org/research/scope-trace-v04/agent.json). Hosted execution is optional and requires payment authorization; it does not grade robustness.
+- [Check a shareable integer sum](https://deomath.org/research/scope-trace-v04?utm_source=github#own-input-heading) or read the [machine guide](https://deomath.org/research/scope-trace-v04/agent.json?utm_source=github). Hosted execution is optional and requires payment authorization; it does not grade robustness.
 
 To report a discrepancy, include the commit, evidence ID, computation and observed vs. expected result. Do not submit private logs, labels or credentials.
 

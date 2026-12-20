@@ -2,7 +2,7 @@
 
 Solucience · DEO Math · December 20, 2026 · Post-challenge retrospective
 
-[한국어](README_KR.md) · [Original SCOPE TRACE V04 research companion](https://github.com/solucience/deo-research-audit/blob/3cb07708ab31bfcd0d59f2b05b01b27969d190fe/research/aimo-interp/README.md) · [Evidence and sources](evidence.json) · [DEOMATH.ORG](https://deomath.org/)
+[한국어](README_KR.md) · [Original SCOPE TRACE V04 research companion](https://github.com/solucience/deo-research-audit/blob/3cb07708ab31bfcd0d59f2b05b01b27969d190fe/research/aimo-interp/README.md) · [Evidence and sources](evidence.json) · [DEOMATH.ORG](https://deomath.org/?utm_source=github)
 
 ## 1. The challenge
 
@@ -112,6 +112,6 @@ The experiment will report actual observation coverage, accuracy on matched rows
 
 This retrospective includes aggregate results, source identifiers and the next evaluation design. The [research companion](https://github.com/solucience/deo-research-audit/blob/3cb07708ab31bfcd0d59f2b05b01b27969d190fe/research/aimo-interp/README.md) links executable controls and CPU arithmetic. Run `python verify_evidence.py` in this directory to check the numerical consistency of the postmortem. Full historical GPU reproduction requires the retained source data and environment, which are outside this public bundle.
 
-Our ongoing research investigates prediction quality and the relationship between evidence, later calculations, and agents' actual decisions. The method and tools are available through [DEOMATH.ORG](https://deomath.org/research/scope-trace-v04).
+Our ongoing research investigates prediction quality and the relationship between evidence, later calculations, and agents' actual decisions. The method and tools are available through [DEOMATH.ORG](https://deomath.org/research/scope-trace-v04?utm_source=github).
 
 ChatGPT and OpenAI Codex assisted with design, implementation, analysis of archived evidence, and writing. This retrospective draws on our own research records and the organizers' public results. Historical source identifiers and aggregate measurements are provided in [evidence.json](evidence.json).

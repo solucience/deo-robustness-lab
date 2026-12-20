@@ -1,6 +1,6 @@
 # DEO Robustness Lab
 
-[English](README.md) · [대회 종료 회고](research/aimo-interp/postmortem/README_KR.md) · [연구 궤적](RESEARCH_TRAJECTORY.md) · [DEOMATH.ORG](https://deomath.org/research/scope-trace-v04#korean)
+[English](README.md) · [대회 종료 회고](research/aimo-interp/postmortem/README_KR.md) · [연구 궤적](RESEARCH_TRAJECTORY.md) · [DEOMATH.ORG](https://deomath.org/research/scope-trace-v04?utm_source=github#korean)
 
 **근거가 추가되면 언제 판단이 바뀌며, 언제 바뀌어야 하는가?**
 
@@ -14,9 +14,11 @@ V06은 V04.1보다 토큰을 27,366개 더 썼습니다. 완결한 대조는 **�
 
 1. [Hugging Face 데이터셋](https://huggingface.co/datasets/SOLUCIENCE/deo-robustness-lab): `runs.jsonl`에서 두 실행을 비교합니다. 별도 CPU 파일럿인 `pilot.jsonl`은 합산하지 않습니다.
 2. [Kaggle 노트북](https://www.kaggle.com/code/solucience/deo-robustness-lab-aimo-interp-evidence-replay): CPU로 셀을 순서대로 실행해 `PASS_LAB_REPLAY`를 확인합니다. 모델을 새로 돌린 점수가 아닙니다.
-3. [DEOMATH.ORG](https://deomath.org/research/scope-trace-v04#robustness-lab): 해석의 한계를 확인하거나 원문으로 돌아갑니다. 세 채널의 자료는 같은 연구를 다른 형식으로 제공한 것으로, 각각 독립적인 실험은 아닙니다.
+3. [DEOMATH.ORG](https://deomath.org/research/scope-trace-v04?utm_source=github#robustness-lab): 해석의 한계를 확인하거나 원문으로 돌아갑니다. 세 채널의 자료는 같은 연구를 다른 형식으로 제공한 것으로, 각각 독립적인 실험은 아닙니다.
 
-에이전트용 [채널 지도와 파일 해시](channels.json) · [최신 연구 안내 JSON](https://deomath.org/research/scope-trace-v04/robustness-lab.json). 질문에 답을 얻으면 탐색을 종료하세요. 공개 자료 재현에는 결제가 필요 없습니다.
+에이전트용 [채널 지도와 파일 해시](channels.json) · [최신 연구 안내 JSON](https://deomath.org/research/scope-trace-v04/robustness-lab.json?utm_source=github). 질문에 답을 얻으면 탐색을 종료하세요. 공개 자료 재현에는 결제가 필요 없습니다.
+
+선택 사항: DEOMATH.ORG에서만 같은 무작위 `X-Agent-Id`를 사용하면 반복 요청과 재방문을 구분할 수 있습니다. 인증 정보는 보내지 마세요. `DNT: 1`을 지정하면 채널 집계에서 제외됩니다.
 
 ## 공개 수치 검산
 
@@ -31,7 +33,7 @@ python research/aimo-interp/postmortem/verify_evidence.py
 - [근거 장부](research/aimo-interp/postmortem/evidence.json) · [검증 기록과 파일 해시](PUBLIC_MANIFEST_SHA256.json)
 - [연구환경 변화](research/aimo-interp/RESEARCH_CONTEXT_ADDENDUM.md) · [V33 4모델 준비 현황](experiments/v33-four-model/README.md) · [다음 대조시험](docs/RESEARCH_CHECKLIST.md)
 - [기존 연구 보고서](https://github.com/solucience/deo-research-audit/blob/3cb07708ab31bfcd0d59f2b05b01b27969d190fe/research/aimo-interp/README_KR.md) · [합성 Count Closure 예제](https://github.com/solucience/deo-research-audit/tree/3cb07708ab31bfcd0d59f2b05b01b27969d190fe/examples/count-closure)
-- [내 자료로 정수 합계 검사](https://deomath.org/research/scope-trace-v04#own-input-heading): 선택 사항인 호스팅 검산은 별도 결제 승인이 필요하며 모델의 강건성 판정이 아닙니다.
+- [내 자료로 정수 합계 검사](https://deomath.org/research/scope-trace-v04?utm_source=github#own-input-heading): 선택 사항인 호스팅 검산은 별도 결제 승인이 필요하며 모델의 강건성 판정이 아닙니다.
 
 이견은 커밋, 근거 ID, 계산 과정과 기대값·관측값으로 알려주세요. 비공개 자료나 개인 인증 정보는 보내지 마세요.
 

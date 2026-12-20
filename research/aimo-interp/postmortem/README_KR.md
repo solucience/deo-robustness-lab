@@ -2,7 +2,7 @@
 
 Solucience · DEO Math · 2026년 12월 20일 · 대회 종료 후 회고
 
-[English](README.md) · [기존 SCOPE TRACE V04 연구 보고서](https://github.com/solucience/deo-research-audit/blob/3cb07708ab31bfcd0d59f2b05b01b27969d190fe/research/aimo-interp/README_KR.md) · [수치 및 출처 장부](evidence.json) · [DEOMATH.ORG](https://deomath.org/)
+[English](README.md) · [기존 SCOPE TRACE V04 연구 보고서](https://github.com/solucience/deo-research-audit/blob/3cb07708ab31bfcd0d59f2b05b01b27969d190fe/research/aimo-interp/README_KR.md) · [수치 및 출처 장부](evidence.json) · [DEOMATH.ORG](https://deomath.org/?utm_source=github)
 
 ## 1. 대회가 물었던 것
 
@@ -112,6 +112,6 @@ V33의 보존 CPU 엔진은 중복 제거한 공개 개발 43개 모델·문항 
 
 이 회고는 우리 실험의 집계, 수치 출처와 후속 시험 설계를 공개한다. [기존 연구 자료](https://github.com/solucience/deo-research-audit/blob/3cb07708ab31bfcd0d59f2b05b01b27969d190fe/research/aimo-interp/README_KR.md)에서는 합성 대조와 CPU 검산을 실행할 수 있고, [검증 스크립트](verify_evidence.py)는 이 회고의 수치 일관성을 재검산한다. 역사적 GPU 실행을 독립 재현하는 데 필요한 전체 원본 자료는 포함하지 않았다.
 
-DEO의 다음 연구는 단순한 정답률을 높이는 시스템과 함께, 모델이나 도구의 관측 결과가 후속 행동에 실제로 사용됐는지 검사하는 방식도 검증한다. 후속 이용과 방법 설명은 [DEOMATH.ORG](https://deomath.org/research/scope-trace-v04)에서 이어간다.
+DEO의 다음 연구는 단순한 정답률을 높이는 시스템과 함께, 모델이나 도구의 관측 결과가 후속 행동에 실제로 사용됐는지 검사하는 방식도 검증한다. 후속 이용과 방법 설명은 [DEOMATH.ORG](https://deomath.org/research/scope-trace-v04?utm_source=github)에서 이어간다.
 
 연구 설계, 코드, 보존 기록의 분석 및 글 작성에 ChatGPT와 OpenAI Codex가 활용됐다. 공개 회고는 자체 기록과 주최측 공개 결과를 사용한다. 본문에 연결된 역사적 출처의 식별자는 [evidence.json](evidence.json)에 기록되어 있다.
