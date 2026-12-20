@@ -8,6 +8,16 @@ Solucience는 동적균형연산(Dynamic Equilibrium Operation, DEO) 관점에�
 
 SCOPE TRACE V04는 공개 MAIN 검증에서 14/21을 기록했습니다. 수식 수준에서 24건을 검산했지만 판독기가 찾은 명시적 후속 연결은 0건, CPU 기준과 비교한 판정 변경도 0/21건이었습니다. 실제 사용이 없었다고 단정하지 않습니다. 주최 측의 비공개 최종 순위와도 구분합니다.
 
+## 03 | [수정값을 계산했다. 최종 답에도 썼을까?](experiments/03-correction-propagation/README_KR.md)
+
+두 경로 모두 합계 41을 구하고 답 1을 냈습니다. 한쪽은 41을 썼지만 다른 쪽은 이전 합계 29를 꺼냈습니다. 최종 계산에서 참조한 버전을 거슬러 올라가 이전 값이 들어온 단계와 연결 기록이 빠진 경우를 구분합니다.
+
+```sh
+python experiments/03-correction-propagation/replay.py
+```
+
+기대 결과는 `PASS_CORRECTION_PROPAGATION`입니다. 과거 산술 검산과 합성 경로 7개를 분리하며 모델을 다시 실행하지 않습니다.
+
 ## 02 | [근거를 삭제해도 AI는 계속 승인할까?](experiments/02-evidence-deletion/README_KR.md)
 
 한 검토 모델은 도출 줄을 6회 모두 찾았지만, 그 줄을 지우자 3회 모두 조건을 되풀이한 문장을 골랐습니다. 근거를 찾는 능력과 근거가 없다고 답하는 능력이 어떻게 다른지, 주문량과 재고량이 우연히 같은 합성 사례로 살펴봅니다.

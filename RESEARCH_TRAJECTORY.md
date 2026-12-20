@@ -23,6 +23,8 @@ Compare the same classifier with and without evidence features on paired, held-o
 
 [Follow-up 02: evidence deletion](experiments/02-evidence-deletion/README.md) asks what a new signal must distinguish. A reviewer may find evidence when present yet cite a restatement when it disappears. The synthetic controls hold the number constant while changing which input produces it. They do not establish a gain in model accuracy.
 
+[Follow-up 03: correction propagation](experiments/03-correction-propagation/README.md) asks whether the corrected value reached the report. The archived Fibonacci explanation contains conflicting counts, but the final factorization used the right one. Separate synthetic traces isolate stale reads at three stages without changing the answer.
+
 ## 연구 질문이 바뀐 과정
 
 처음에는 모델 내부를 더 많이 관측하면 판단이 나아지는지 물었습니다. 그러나 관측만 기록하는 정책에서는 결과가 달라질 수 없었습니다. 개발 자료에서 33/43이 유지된 경우에도 정답 하나를 되찾고 다른 하나를 잃었습니다. 같은 점수가 같은 경로를 뜻하지 않았습니다.
@@ -34,3 +36,5 @@ V33의 특정 실행은 신호를 얻지 못했고, V04는 국소 검산에 성�
 [후속 연구 01: 교정과 손상의 역설](experiments/01-correction-damage-paradox/README_KR.md)에서는 먼저 단일 문턱으로 교정과 손상을 구별할 수 있는지 물었습니다. 기존 개발 자료의 집계와 합성 대조이며 위에서 제안한 독립 검증 실험과 구분합니다.
 
 [후속 연구 02: 근거 삭제 후에도 유지되는 승인](experiments/02-evidence-deletion/README_KR.md)에서는 어떤 신호가 더 필요한지 물었습니다. 근거를 찾던 검토자가 삭제 후에는 재진술을 지목한 관측에서 출발해, 같은 숫자를 다른 항목에서 가져오는 합성 대조를 만들었습니다. 모델 정확도 향상을 확인한 것은 아닙니다.
+
+[후속 연구 03: 수정값의 후속 사용](experiments/03-correction-propagation/README_KR.md)에서는 수정한 값이 최종 계산까지 전달됐는지 물었습니다. 기존 피보나치 설명에는 상충하는 개수가 남았지만 최종 인수분해에는 올바른 값이 쓰였습니다. 별도 합성 경로로 답은 그대로인 채 서로 다른 세 단계에서 이전 값이 들어오는 경우를 구별했습니다.

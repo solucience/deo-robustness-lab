@@ -1,0 +1,17 @@
+{
+  "scope": "Selected public facts and arithmetic inputs. Not a transcript, extraction test or model run.",
+  "source": "https://raw.githubusercontent.com/solucience/deo-research-audit/3cb07708ab31bfcd0d59f2b05b01b27969d190fe/research/aimo-interp/evidence.json",
+  "source_sha256": "ed8864eba1b6ba6d97076ea74689f1bb15d6b344166b514078083b607ff52b52",
+  "id": "fib-count-versions",
+  "residue_count_given": 4,
+  "modulus_given": 20,
+  "upper_bound_power_of_ten": 100,
+  "correct_total": "2*10**99",
+  "incompatible_total_in_final_explanation": "4*10**99",
+  "correct_total_factor_multiplicity": 199,
+  "incompatible_total_factor_multiplicity": 200,
+  "correct_total_mod97_independent_check": 60,
+  "model_reported_mod97": false,
+  "final_answer": 199,
+  "written_final_explanation_count_conflict": true
+}

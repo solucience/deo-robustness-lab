@@ -1,0 +1,35 @@
+{
+  "scope": "Constructed versioned arithmetic traces, not inferred language-model dependencies.",
+  "parameters": {"old": 8, "corrected": 12, "scale": 3, "offset": 5, "modulus": 4, "probe": 5},
+  "before_correction": [["s0", "scale", "x0"], ["t0", "add", "s0"]],
+  "cases": {
+    "propagated": {
+      "after": [["s1", "scale", "x1"], ["t1", "add", "s1"]],
+      "read": "t1", "reported": 1
+    },
+    "old_input": {
+      "after": [["s1", "scale", "x0"], ["t1", "add", "s1"]],
+      "read": "t1", "reported": 1
+    },
+    "lost_after_scale": {
+      "after": [["s1", "scale", "x1"], ["t1", "add", "s0"]],
+      "read": "t1", "reported": 1
+    },
+    "lost_after_total": {
+      "after": [["s1", "scale", "x1"], ["t1", "add", "s1"]],
+      "read": "t0", "reported": 1
+    },
+    "repaired": {
+      "after": [["s1", "scale", "x1"], ["t1", "add", "s0"], ["t2", "add", "s1"]],
+      "read": "t2", "reported": 1
+    },
+    "unlinked": {
+      "after": [["s1", "scale", "x1"], ["t1", "add", "s1"]],
+      "read": null, "reported": 1
+    },
+    "truncated": {
+      "after": [["s1", "scale", "x1"]],
+      "read": null, "reported": null
+    }
+  }
+}

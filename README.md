@@ -7,6 +7,16 @@
 Solucience studies AI reasoning robustness using Dynamic Equilibrium Operation (DEO).
 Our first case is SCOPE TRACE V04. It verified 24 local claims, recognized no explicit downstream uses and changed **0 of 21** baseline predictions. Those are different units. No detected link does not mean the model ignored the evidence.
 
+## 03 | [The correction was computed. Did it reach the answer?](experiments/03-correction-propagation/README.md)
+
+Two traces compute 41 and report 1. Only one uses 41; the other reads a cached 29. Follow the version actually used, locate the first stale read and distinguish it from an unrecorded link.
+
+```sh
+python experiments/03-correction-propagation/replay.py
+```
+
+Expect `PASS_CORRECTION_PROPAGATION`. The historical arithmetic and the seven synthetic traces are separate. No model rerun is needed.
+
 ## 02 | [When the evidence disappears, does the reviewer still say yes?](experiments/02-evidence-deletion/README.md)
 
 One reviewer found a derivation in all six displays but selected a restatement in all three rotations after deletion. Test the difference between locating evidence and refusing an unsupported citation with a synthetic order whose quantity happens to equal the stock count.

@@ -1,0 +1,44 @@
+{
+  "historical_arithmetic": {
+    "correct_total": "2*10**99",
+    "conflicting_total": "4*10**99",
+    "multiplicities": [199, 200],
+    "correct_total_mod97": 60,
+    "reported_answer_matches": true,
+    "count_conflict": true
+  },
+  "synthetic_sweep": {"settings": 240, "primary_collisions": 61, "double_collisions": 6},
+  "synthetic": {
+    "reference": {"total": 41, "answer": 1, "probe": 1},
+    "cases": {
+      "propagated": {
+        "status": "CURRENT", "first_stale_read": null, "path": ["x1", "s1", "t1"],
+        "total": 41, "answer_matches": true, "probe": 1
+      },
+      "old_input": {
+        "status": "STALE_DEPENDENCY", "first_stale_read": "scale", "path": ["x0", "s1", "t1"],
+        "total": 29, "answer_matches": true, "probe": 4
+      },
+      "lost_after_scale": {
+        "status": "STALE_DEPENDENCY", "first_stale_read": "add", "path": ["x0", "s0", "t1"],
+        "total": 29, "answer_matches": true, "probe": 4
+      },
+      "lost_after_total": {
+        "status": "STALE_DEPENDENCY", "first_stale_read": "report", "path": ["x0", "s0", "t0"],
+        "total": 29, "answer_matches": true, "probe": 4
+      },
+      "repaired": {
+        "status": "CURRENT", "first_stale_read": null, "path": ["x1", "s1", "t2"],
+        "total": 41, "answer_matches": true, "probe": 1
+      },
+      "unlinked": {
+        "status": "UNOBSERVED", "first_stale_read": null, "path": null,
+        "total": null, "answer_matches": true, "probe": null
+      },
+      "truncated": {
+        "status": "NO_OUTPUT", "first_stale_read": null, "path": null,
+        "total": null, "answer_matches": null, "probe": null
+      }
+    }
+  }
+}
