@@ -7,6 +7,16 @@
 Solucience studies AI reasoning robustness using Dynamic Equilibrium Operation (DEO).
 Our first case is SCOPE TRACE V04. It verified 24 local claims, recognized no explicit downstream uses and changed **0 of 21** baseline predictions. Those are different units. No detected link does not mean the model ignored the evidence.
 
+## 02 | [When the evidence disappears, does the reviewer still say yes?](experiments/02-evidence-deletion/README.md)
+
+One reviewer found a derivation in all six displays but selected a restatement in all three rotations after deletion. Test the difference between locating evidence and refusing an unsupported citation with a synthetic order whose quantity happens to equal the stock count.
+
+```sh
+python experiments/02-evidence-deletion/replay.py
+```
+
+Expect `PASS_EVIDENCE_DELETION`. The archived counts and the executable examples are separate. No models are called.
+
 ## 01 | [Can better detection make robustness decisions worse?](experiments/01-correction-damage-paradox/README.md)
 
 A development study caught 7 more fragile cases but damaged 11 correct decisions. Can you keep the fixes without the damage? Two synthetic controls give different answers despite identical before-and-after predictions. Replay the counts and controls offline with Python 3.9+:

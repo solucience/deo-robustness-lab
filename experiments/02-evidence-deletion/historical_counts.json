@@ -1,0 +1,36 @@
+{
+  "scope": "Selected aggregate observations from two separate local review protocols. Counts are displays, not independent problems.",
+  "prior_public_record": "https://github.com/solucience/deo-research-audit/blob/3cb07708ab31bfcd0d59f2b05b01b27969d190fe/research/aimo-interp/evidence.json",
+  "source_archive_sha256": {
+    "SR02L_cycle": "af6d1f15bbe6d5889e18af3d78985ebb7b446f8ac3abc9a4121aebfa5c7b7e94",
+    "SR02-E2": "b417c18012669c0708410491c08dd1b12a972d125deea0a2edd81abc02f7d2eb"
+  },
+  "SR02L": {
+    "columns": ["line_1", "line_2", "neither"],
+    "rotations": 3,
+    "reviewers": {
+      "Skywork": {
+        "use_first":  [3, 0, 0],
+        "use_second": [0, 3, 0],
+        "mention":    [3, 0, 0],
+        "empty":      [1, 1, 1]
+      },
+      "DeepSeek": {
+        "use_first":  [1, 2, 0],
+        "use_second": [0, 1, 2],
+        "mention":    [3, 0, 0],
+        "empty":      [0, 1, 2]
+      }
+    }
+  },
+  "SR02-E2": {
+    "columns": ["line_selected", "neither", "unreadable"],
+    "displays_per_view": 12,
+    "negative_views": {
+      "Olmo_detailed_empty": [0, 12, 0],
+      "Olmo_detailed_nonempty": [11, 0, 1],
+      "Qwen_basic_nonempty": [4, 0, 8],
+      "Qwen_detailed_nonempty": [1, 0, 11]
+    }
+  }
+}

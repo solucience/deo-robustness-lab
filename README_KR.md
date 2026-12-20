@@ -8,6 +8,16 @@ Solucience는 동적균형연산(Dynamic Equilibrium Operation, DEO) 관점에�
 
 SCOPE TRACE V04는 공개 MAIN 검증에서 14/21을 기록했습니다. 수식 수준에서 24건을 검산했지만 판독기가 찾은 명시적 후속 연결은 0건, CPU 기준과 비교한 판정 변경도 0/21건이었습니다. 실제 사용이 없었다고 단정하지 않습니다. 주최 측의 비공개 최종 순위와도 구분합니다.
 
+## 02 | [근거를 삭제해도 AI는 계속 승인할까?](experiments/02-evidence-deletion/README_KR.md)
+
+한 검토 모델은 도출 줄을 6회 모두 찾았지만, 그 줄을 지우자 3회 모두 조건을 되풀이한 문장을 골랐습니다. 근거를 찾는 능력과 근거가 없다고 답하는 능력이 어떻게 다른지, 주문량과 재고량이 우연히 같은 합성 사례로 살펴봅니다.
+
+```sh
+python experiments/02-evidence-deletion/replay.py
+```
+
+기대 결과는 `PASS_EVIDENCE_DELETION`입니다. 과거 관측 집계와 합성 대조를 분리하며 모델을 다시 실행하지 않습니다.
+
 ## 01 | [교정과 손상의 역설](experiments/01-correction-damage-paradox/README_KR.md)
 
 개발 자료에서 비강건 사례를 7건 더 발견했지만 기존 정답 11건을 잃었습니다. 손상 없이 교정만 남길 수 있을까요? 변경 전후 판정이 같은 두 합성 사례에서 답이 달라집니다. Python 3.9 이상으로 오프라인에서 확인할 수 있습니다.

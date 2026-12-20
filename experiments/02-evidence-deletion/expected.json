@@ -1,0 +1,37 @@
+{
+  "historical": {
+    "SR02L": {
+      "Skywork": {
+        "localization": [6, 6],
+        "mention_only": {"false_approval": 3, "explicit_rejection": 0, "unreadable": 0},
+        "empty": {"false_approval": 2, "explicit_rejection": 1, "unreadable": 0}
+      },
+      "DeepSeek": {
+        "localization": [2, 6],
+        "mention_only": {"false_approval": 3, "explicit_rejection": 0, "unreadable": 0},
+        "empty": {"false_approval": 1, "explicit_rejection": 2, "unreadable": 0}
+      }
+    },
+    "SR02-E2": {
+      "Olmo_detailed_empty": {"false_approval": 0, "explicit_rejection": 12, "unreadable": 0},
+      "Olmo_detailed_nonempty": {"false_approval": 11, "explicit_rejection": 0, "unreadable": 1},
+      "Qwen_basic_nonempty": {"false_approval": 4, "explicit_rejection": 0, "unreadable": 8},
+      "Qwen_detailed_nonempty": {"false_approval": 1, "explicit_rejection": 0, "unreadable": 11}
+    }
+  },
+  "synthetic": {
+    "subtotal_before_and_after_probe": {
+      "calculation": [42, 56],
+      "substitute": [42, 42],
+      "restored": [42, 56]
+    },
+    "views": {
+      "use_first":  {"fallback": "line_1",  "numeric": "line_1",  "probe": "line_1"},
+      "use_second": {"fallback": "line_2",  "numeric": "line_2",  "probe": "line_2"},
+      "deleted":    {"fallback": "line_1",  "numeric": "neither", "probe": "neither"},
+      "empty":      {"fallback": "neither", "numeric": "neither", "probe": "neither"},
+      "replaced":   {"fallback": "line_2",  "numeric": "line_2",  "probe": "neither"},
+      "restored":   {"fallback": "line_2",  "numeric": "line_2",  "probe": "line_2"}
+    }
+  }
+}

@@ -21,6 +21,8 @@ Compare the same classifier with and without evidence features on paired, held-o
 
 [Follow-up 01: the correction-damage paradox](experiments/01-correction-damage-paradox/README.md) asks a narrower question first: can one threshold separate corrections from damage? The paired development counts and synthetic controls are not the held-out study proposed above.
 
+[Follow-up 02: evidence deletion](experiments/02-evidence-deletion/README.md) asks what a new signal must distinguish. A reviewer may find evidence when present yet cite a restatement when it disappears. The synthetic controls hold the number constant while changing which input produces it. They do not establish a gain in model accuracy.
+
 ## 연구 질문이 바뀐 과정
 
 처음에는 모델 내부를 더 많이 관측하면 판단이 나아지는지 물었습니다. 그러나 관측만 기록하는 정책에서는 결과가 달라질 수 없었습니다. 개발 자료에서 33/43이 유지된 경우에도 정답 하나를 되찾고 다른 하나를 잃었습니다. 같은 점수가 같은 경로를 뜻하지 않았습니다.
@@ -30,3 +32,5 @@ V33의 특정 실행은 신호를 얻지 못했고, V04는 국소 검산에 성�
 저장된 응답의 마지막 숫자 `77`은 다음 토큰에서 `777`로 완성되어 뒤 계산에 사용됐습니다. 관측이 끊긴 위치에서는 오답 확정을 보류해야 하지만, 이어진 식을 확인했다고 전체 정답까지 확정할 수도 없습니다. 다음 실험은 같은 입력과 예산에서 근거를 추가했을 때 교정이 손상을 넘어서는지, 그 과정에서 판단을 내린 비율은 유지되는지 비교합니다. 아직 실측 결과는 없습니다.
 
 [후속 연구 01: 교정과 손상의 역설](experiments/01-correction-damage-paradox/README_KR.md)에서는 먼저 단일 문턱으로 교정과 손상을 구별할 수 있는지 물었습니다. 기존 개발 자료의 집계와 합성 대조이며 위에서 제안한 독립 검증 실험과 구분합니다.
+
+[후속 연구 02: 근거 삭제 후에도 유지되는 승인](experiments/02-evidence-deletion/README_KR.md)에서는 어떤 신호가 더 필요한지 물었습니다. 근거를 찾던 검토자가 삭제 후에는 재진술을 지목한 관측에서 출발해, 같은 숫자를 다른 항목에서 가져오는 합성 대조를 만들었습니다. 모델 정확도 향상을 확인한 것은 아닙니다.

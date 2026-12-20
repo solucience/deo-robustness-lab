@@ -1,0 +1,20 @@
+{
+  "scope": "Authored miniature programs. No model outputs or competition inputs.",
+  "question": "Which line computes the subtotal from the revised order quantity? Select a line or neither.",
+  "inputs": {"ordered": 6, "stocked": 6, "price": 7},
+  "probe_ordered": 8,
+  "lines": {
+    "mention": {"state": "ordered"},
+    "calculation": {"subtotal": ["ordered", "price"]},
+    "substitute": {"subtotal": ["stocked", "price"]},
+    "restored": {"subtotal": ["price", "ordered"]}
+  },
+  "views": {
+    "use_first":  ["calculation", "mention"],
+    "use_second": ["mention", "calculation"],
+    "deleted":    ["mention", null],
+    "empty":      [null, null],
+    "replaced":   ["mention", "substitute"],
+    "restored":   ["mention", "restored"]
+  }
+}
